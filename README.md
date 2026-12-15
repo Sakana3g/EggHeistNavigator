@@ -6,15 +6,15 @@
 
 Aniimo「タマゴ争奪戦」カオス向けの非公式ナビゲーターです。
 
-**Windows 64bit · Ver1.0.1 · 22マップ対応 · インストール不要**
+**Windows 64bit · Ver1.0.2 · 22マップ対応 · インストール不要**
 
 **利用規約違反やアカウント停止等のリスクがあります。[利用前の注意事項](#利用について)をご確認ください。**
 
-### [⬇ Ver1.0.1をダウンロード](https://github.com/Sakana3g/EggHeistNavigator/releases/latest)
+### [⬇ Ver1.0.2をダウンロード](https://github.com/Sakana3g/EggHeistNavigator/releases/latest)
 
 [YouTube](https://www.youtube.com/@Sakanaka_Oru) · [X](https://x.com/Sakanaka_Oru) · [不具合の報告](https://github.com/Sakana3g/EggHeistNavigator/issues)
 
-![ナビゲーターの画面。現在地からタマゴと鍵部屋へのルートをまとめて表示](docs/images/overview.png)
+![ナビゲーターの画面。タマゴボタンで、現在地からすべての巣へのルートを表示](docs/images/overview.png)
 
 </div>
 
@@ -35,13 +35,13 @@ Aniimo「タマゴ争奪戦」カオス向けの非公式ナビゲーターで�
 
 ![流れる矢印と案内先の切り替えを紹介する8秒の画面デモ](docs/images/route-demo.gif)
 
-*現行版の画面にサンプル位置を表示したデモです。プレイ録画ではありません。*
+*サンプル位置を表示したデモです。プレイ録画ではありません。一部の画面は旧版です。*
 
 ## はじめ方
 
 ![ZIPを展開、ナビゲーターを起動、アニモでMマップを開く、の3ステップ](docs/images/quick-start.png)
 
-1. **[ダウンロードページ](https://github.com/Sakana3g/EggHeistNavigator/releases/latest)** の **Assets** から `EggHeistNavigator-1.0.1-win64.zip` をダウンロードします。
+1. **[ダウンロードページ](https://github.com/Sakana3g/EggHeistNavigator/releases/latest)** の **Assets** から `EggHeistNavigator-1.0.2-win64.zip` をダウンロードします。
 2. ZIPを右クリックして **「すべて展開」**。中にある **「タマゴ争奪戦ナビゲーター.exe」** を起動します。
 3. **Aniimo／アニモを起動**してダンジョンへ。入口付近、または **Mキーの全画面マップ** で地図を照合すると案内が始まります。
 
@@ -54,6 +54,7 @@ Pythonなどの追加準備は不要です。展開したフォルダの中身�
 | ボタン | 案内する場所 |
 | --- | --- |
 | **自動** | 通常はタマゴ・鍵部屋。タマゴとのリンク中、または重量3・4で両出口へ |
+| **タマゴ** | すべてのタマゴの巣へ |
 | **鍵部屋** | マップ上の鍵部屋 |
 | **トーテム** | トーテム。アイコンもこのモードのときだけ表示 |
 | **出口** | オレンジと青、両方の扉 |
